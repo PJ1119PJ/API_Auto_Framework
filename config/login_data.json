@@ -1,0 +1,23 @@
+[
+  {
+    "scene": "成功创建文章",
+    "title": "大厂测试开发项目",
+    "body": "接口自动化框架实战",
+    "userId": 1,
+    "expected_code": 201
+  },
+  {
+    "scene": "异常测试-标题为空",
+    "title": "",
+    "body": "内容正常",
+    "userId": 1,
+    "expected_code": 201
+  },
+  {
+    "scene": "异常测试-用户ID为负数",
+    "title": "标题正常",
+    "body": "内容正常",
+    "userId": -999,
+    "expected_code": 201
+  }
+]
